@@ -3,74 +3,37 @@
 
 **Estudiante:** Leandro Manuel Díaz
 
-## Nombre del proyecto
-
-EducaPlus - Plataforma de cursos online.
-
 ## Descripción
+EducaPlus es una plataforma web de cursos online que permite consultar cursos disponibles e inscribirse de manera sencilla.
 
-EducaPlus es una aplicación web que permite explorar cursos online, consultar sus características y gestionar inscripciones de manera sencilla.
-
-## Funcionalidades implementadas
-
-- Página de inicio con información y estadísticas de los cursos.
-- Catálogo de cursos.
-- Buscador por nombre.
+## Funcionalidades
+- Visualización de cursos disponibles.
+- Búsqueda de cursos por nombre.
 - Filtro por categoría.
-- Detalle individual de cada curso.
-- Inscripción a cursos.
+- Consulta del detalle de cada curso.
+- Inscripción y eliminación de cursos.
 - Prevención de inscripciones duplicadas.
-- Eliminación de inscripciones.
-- Cálculo del importe total.
-- Persistencia de inscripciones mediante localStorage.
+- Cálculo del total de las inscripciones.
 - Formulario de contacto con validaciones.
-- Navegación entre páginas.
 
 ## Tecnologías utilizadas
-
-### Frontend
-- React
-- Vite
+- React y Vite
 - JavaScript
-- React Router DOM
+- React Router
 - React Bootstrap
 - Zustand
-- CSS
-
-### Backend
-- Node.js
-- Express
-- CORS
+- Node.js y Express
 - JSON
 
-## API utilizada
+## API
+Se desarrolló una API propia para obtener los cursos.
 
-Se desarrolló una API REST propia utilizando Node.js y Express.
-
-La API permite consultar los cursos almacenados en un archivo JSON.
-
-Endpoints implementados:
-
-- GET `/api/cursos`: obtiene todos los cursos.
-- GET `/api/cursos/:id`: obtiene el detalle de un curso según su identificador.
-
-Dirección local de la API:
-
-`http://localhost:3000/api/cursos`
+- `GET /api/cursos`: obtiene todos los cursos.
+- `GET /api/cursos/:id`: obtiene un curso por su ID.
 
 ## Instalación y ejecución
 
-### 1. Descargar el proyecto
-
-Clonar el repositorio:
-
-```bash
-git clone URL_DEL_REPOSITORIO
-```
-
-### 2. Ejecutar el backend
-
-Abrir una terminal:
+**Backend:**
 
 ```bash
 cd backendEducaPlus
@@ -78,13 +41,7 @@ npm install
 npm run dev
 ```
 
-El servidor estará disponible en:
-
-`http://localhost:3000`
-
-### 3. Ejecutar el frontend
-
-Abrir una segunda terminal:
+**Frontend:** abrir otra terminal y ejecutar:
 
 ```bash
 cd EducaPlus
@@ -92,12 +49,9 @@ npm install
 npm run dev
 ```
 
-Vite mostrará la dirección local para ingresar a la aplicación, normalmente:
-
-`http://localhost:5173`
+Luego ingresar a la dirección que muestra Vite, normalmente `http://localhost:5173`.
 
 ## Autor
-
 Leandro Manuel Díaz
 
-Proyecto integrador de Programación Web II.
+Proyecto Integrador - Programación Web II.
