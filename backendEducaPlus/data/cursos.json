@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Desarrollo Web Full Stack",
+    "categoria": "Programación",
+    "descripcion": "Aprendé a desarrollar sitios y aplicaciones web desde cero.",
+    "descripcionCompleta": "En este curso aprenderás HTML, CSS, JavaScript, React y Node.js para desarrollar aplicaciones web completas.",
+    "precio": 45000,
+    "duracion": "6 meses",
+    "nivel": "Principiante",
+    "profesor": "Carlos Martínez",
+    "imagen": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+  },
+  {
+    "id": 2,
+    "nombre": "Diseño UX/UI",
+    "categoria": "Diseño",
+    "descripcion": "Aprendé a diseñar interfaces modernas y experiencias digitales.",
+    "descripcionCompleta": "Conocé los principios del diseño UX/UI, creación de prototipos, wireframes y diseño de interfaces.",
+    "precio": 35000,
+    "duracion": "4 meses",
+    "nivel": "Principiante",
+    "profesor": "María González",
+    "imagen": "https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800"
+  },
+  {
+    "id": 3,
+    "nombre": "JavaScript desde cero",
+    "categoria": "Programación",
+    "descripcion": "Dominá los fundamentos de JavaScript y la programación.",
+    "descripcionCompleta": "Aprenderás variables, funciones, condicionales, ciclos, arrays, objetos y manipulación del DOM.",
+    "precio": 28000,
+    "duracion": "3 meses",
+    "nivel": "Principiante",
+    "profesor": "Juan Pérez",
+    "imagen": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800"
+  },
+  {
+    "id": 4,
+    "nombre": "Marketing Digital",
+    "categoria": "Marketing",
+    "descripcion": "Aprendé a crear estrategias para potenciar negocios en internet.",
+    "descripcionCompleta": "Estudiarás redes sociales, publicidad digital, posicionamiento SEO y estrategias de marketing.",
+    "precio": 32000,
+    "duracion": "4 meses",
+    "nivel": "Intermedio",
+    "profesor": "Laura Fernández",
+    "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+  },
+  {
+    "id": 5,
+    "nombre": "Excel Profesional",
+    "categoria": "Ofimática",
+    "descripcion": "Mejorá tus habilidades con hojas de cálculo y análisis de datos.",
+    "descripcionCompleta": "Aprenderás fórmulas, funciones, tablas dinámicas, gráficos y herramientas para trabajar con datos.",
+    "precio": 22000,
+    "duracion": "2 meses",
+    "nivel": "Principiante",
+    "profesor": "Pedro López",
+    "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+  },
+  {
+    "id": 6,
+    "nombre": "Python para principiantes",
+    "categoria": "Programación",
+    "descripcion": "Iniciate en la programación utilizando Python.",
+    "descripcionCompleta": "Aprenderás los fundamentos de Python, estructuras de datos, funciones y pequeños proyectos prácticos.",
+    "precio": 38000,
+    "duracion": "5 meses",
+    "nivel": "Principiante",
+    "profesor": "Andrés Gómez",
+    "imagen": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+  }
+]
